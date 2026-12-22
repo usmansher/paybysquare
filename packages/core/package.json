@@ -12,7 +12,7 @@
     "iban"
   ],
   "license": "MIT",
-  "author": "usmansher",
+  "author": { "name": "Usman Sher Khan", "url": "https://usmansherkhan.com" },
   "homepage": "https://github.com/usmansher/paybysquare",
   "repository": {
     "type": "git",

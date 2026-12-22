@@ -84,4 +84,4 @@ the SBA or Bysquare.
 
 ## License
 
-MIT © usmansher
+MIT © [Usman Sher Khan](https://usmansherkhan.com)

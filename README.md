@@ -5,7 +5,7 @@
 [![Packagist](https://img.shields.io/packagist/v/paybysquare/php)](https://packagist.org/packages/paybysquare/php)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-An open-source, multi-language Pay By Square suite by usmansher: generate the
+An open-source, multi-language Pay By Square suite by [Usman Sher Khan](https://usmansherkhan.com): generate the
 payload behind Slovak banking payment QR codes in TypeScript, PHP, Laravel, or
 over HTTP — with the **same contract everywhere**. Every implementation is
 verified in CI against the same shared test vectors and the same normative
@@ -156,5 +156,5 @@ QR codes during development (every stack, shared dev parameters), see the
 
 ## License
 
-[MIT](LICENSE) © 2026 usmansher
+[MIT](LICENSE) © 2026 [Usman Sher Khan](https://usmansherkhan.com)
 

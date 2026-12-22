@@ -3,6 +3,7 @@
     "description": "Pay By Square (Slovak payment QR standard) payload generator. Pure PHP, no extensions, no shell-outs.",
     "keywords": ["pay-by-square", "bysquare", "qr", "payment", "slovakia", "sepa", "iban"],
     "license": "MIT",
+    "authors": [{"name": "Usman Sher Khan", "homepage": "https://usmansherkhan.com"}],
     "homepage": "https://github.com/usmansher/paybysquare",
     "require": {
         "php": ">=8.2"

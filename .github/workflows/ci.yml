@@ -59,6 +59,11 @@ jobs:
   laravel:
     name: laravel (Packagist package)
     runs-on: ubuntu-latest
+    # CI checks out a detached commit, so Composer cannot see that ../php is
+    # the 0.1 line and rejects it against "^0.1". Naming the version fixes that.
+    # Keep in step with branch-alias in packages/php/composer.json.
+    env:
+      COMPOSER_ROOT_VERSION: 0.1.x-dev
     defaults:
       run:
         working-directory: packages/laravel

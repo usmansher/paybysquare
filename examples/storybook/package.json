@@ -2,6 +2,7 @@
   "name": "@paybysquare/storybook-demo",
   "version": "0.0.0",
   "private": true,
+  "author": { "name": "Usman Sher Khan", "url": "https://usmansherkhan.com" },
   "type": "module",
   "description": "Interactive Storybook demo for @paybysquare/core, running entirely in the browser.",
   "scripts": {
@@ -16,7 +17,7 @@
   },
   "devDependencies": {
     "@storybook/addon-docs": "^10.6.0",
-    "@storybook/addon-mcp": "^0.7.0",
+    "@storybook/addon-mcp": "^10.6.0",
     "@storybook/react": "^10.6.0",
     "@storybook/react-vite": "^10.6.0",
     "@types/react": "^19.3.0",

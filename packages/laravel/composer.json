@@ -3,6 +3,7 @@
     "description": "Laravel integration for paybysquare/php: config defaults, facade, and Blade QR component.",
     "keywords": ["pay-by-square", "bysquare", "qr", "payment", "slovakia", "laravel"],
     "license": "MIT",
+    "authors": [{"name": "Usman Sher Khan", "homepage": "https://usmansherkhan.com"}],
     "require": {
         "php": ">=8.2",
         "paybysquare/php": "^0.1",

@@ -38,8 +38,10 @@ export function registerAuth(
     return;
   }
 
+  // preParsing, not onRequest: the rate limiter's onRequest hook must run
+  // first so wrong-token guesses are limited too.
   app.addHook(
-    'onRequest',
+    'preParsing',
     async (request: FastifyRequest, reply: FastifyReply) => {
       if (request.method !== 'POST') {
         return;

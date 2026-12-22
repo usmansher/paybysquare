@@ -33,8 +33,15 @@ export function buildApp(opts: AppOptions = {}): FastifyInstance {
   registerRateLimit(app, resolveRateLimit(opts.rateLimit));
   registerAuth(app, opts.authToken ?? process.env.AUTH_TOKEN);
   registerErrorHandler(app);
-  registerPlayground(app, opts.playground ?? process.env.PLAYGROUND !== 'false');
-  registerRoutes(app);
+  // Routes must be added after the rate-limit plugin has loaded: it only
+  // limits routes registered once its onRoute hook exists.
+  app.after(() => {
+    registerPlayground(
+      app,
+      opts.playground ?? process.env.PLAYGROUND !== 'false',
+    );
+    registerRoutes(app);
+  });
 
   return app;
 }

@@ -4,7 +4,7 @@
   "description": "Fastify microservice exposing Pay By Square payload and QR code generation.",
   "private": true,
   "license": "MIT",
-  "author": "usmansher",
+  "author": { "name": "Usman Sher Khan", "url": "https://usmansherkhan.com" },
   "type": "module",
   "engines": {
     "node": ">=22"
